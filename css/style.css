@@ -1424,3 +1424,138 @@ button:focus-visible {
     padding: 65px 20px 45px;
   }
 }
+
+/* CONTACT PAGE */
+
+.contact-hero {
+  text-align: center;
+  padding: 90px 20px 65px;
+}
+
+.contact-page-section {
+  width: min(1100px, 90%);
+  margin: 0 auto 75px;
+}
+
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.contact-page-card {
+  padding: 30px;
+  border-radius: 18px;
+  background: var(--card-bg, var(--surface));
+  border: 1px solid var(--border-color, rgba(100, 120, 140, 0.18));
+}
+
+.contact-icon {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--accent, #168c91);
+}
+
+.contact-page-card h2 {
+  margin: 10px 0;
+}
+
+.contact-page-card p {
+  line-height: 1.7;
+  opacity: 0.8;
+}
+
+.contact-action {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent, #168c91);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.hospital-location-section {
+  width: min(1100px, 90%);
+  margin: 0 auto 85px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.location-copy h2 {
+  margin: 14px 0;
+}
+
+.location-copy p {
+  line-height: 1.8;
+}
+
+.location-hours {
+  margin: 25px 0;
+}
+
+.location-hours h3 {
+  color: var(--accent, #168c91);
+}
+
+.location-secondary {
+  display: block;
+  margin-top: 18px;
+  color: var(--accent, #168c91);
+  font-weight: 600;
+}
+
+.location-visual {
+  min-height: 330px;
+  border-radius: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border-color, rgba(100, 120, 140, 0.18));
+  display: grid;
+  place-items: center;
+  padding: 25px;
+  text-align: center;
+}
+
+.location-placeholder {
+  max-width: 300px;
+}
+
+.location-pin {
+  font-size: 55px;
+  color: var(--accent, #168c91);
+}
+
+.location-note {
+  display: block;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.contact-closing {
+  text-align: center;
+  padding: 65px 20px 85px;
+  background: var(--surface);
+}
+
+.contact-closing h2 {
+  margin: 12px 0;
+}
+
+.contact-closing p {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 760px) {
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hospital-location-section {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-hero {
+    padding: 65px 20px 45px;
+  }
+}
