@@ -1559,3 +1559,100 @@ button:focus-visible {
     padding: 65px 20px 45px;
   }
 }
+
+/* PATIENT INFORMATION PAGE */
+
+.patient-hero {
+  text-align: center;
+  padding: 90px 20px 65px;
+}
+
+.patient-info-layout {
+  width: min(1100px, 90%);
+  margin: 0 auto 80px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.patient-info-card {
+  position: relative;
+  padding: 30px;
+  border-radius: 18px;
+  background: var(--card-bg, var(--surface));
+  border: 1px solid var(--border-color, rgba(100, 120, 140, 0.18));
+}
+
+.patient-info-number {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--accent, #168c91);
+  margin-bottom: 15px;
+}
+
+.patient-info-card h2 {
+  margin-bottom: 12px;
+}
+
+.patient-info-card p {
+  line-height: 1.8;
+  opacity: 0.85;
+}
+
+.patient-info-card ul {
+  padding-left: 20px;
+  line-height: 2;
+}
+
+.patient-highlight {
+  display: grid;
+  gap: 8px;
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.patient-highlight span {
+  color: var(--accent, #168c91);
+  font-weight: 700;
+}
+
+.patient-info-link,
+.patient-contact-links a {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent, #168c91);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.patient-contact-links {
+  display: grid;
+  gap: 5px;
+}
+
+.patient-closing {
+  text-align: center;
+  padding: 65px 20px 85px;
+  background: var(--surface);
+}
+
+.patient-closing h2 {
+  margin-bottom: 12px;
+}
+
+.patient-closing p {
+  margin-bottom: 25px;
+}
+
+@media (max-width: 760px) {
+  .patient-info-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-hero {
+    padding: 65px 20px 45px;
+  }
+}
