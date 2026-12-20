@@ -1172,3 +1172,165 @@ button:focus-visible {
     font-size: 30px;
   }
 }
+
+/* ONLINE CONSULTATIONS PAGE */
+
+.consultation-intro {
+  padding: 85px 9%;
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.consultation-symbol {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  background:
+    radial-gradient(circle, rgba(22,140,135,.18), transparent 65%),
+    var(--surface);
+  border: 1px solid var(--border);
+  color: var(--teal);
+  font-size: 120px;
+}
+
+.consultation-copy h2 {
+  margin-top: 15px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 37px;
+}
+
+.consultation-copy p {
+  margin-top: 17px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.consultation-copy .button {
+  margin-top: 25px;
+}
+
+.consultation-process {
+  padding: 75px 9%;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.process-card {
+  padding: 28px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--background);
+}
+
+.process-card > span {
+  color: var(--teal);
+  font-family: 'Manrope', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.process-card h3 {
+  margin-top: 17px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 18px;
+}
+
+.process-card p {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.consultation-enquiry {
+  padding: 80px 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.consultation-enquiry h2 {
+  margin-top: 14px;
+  color: var(--navy);
+  font-family: 'Manrope', sans-serif;
+  font-size: 35px;
+}
+
+.consultation-enquiry p {
+  max-width: 480px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.privacy-note {
+  margin: 0 9% 80px;
+  padding: 23px;
+  border-left: 4px solid var(--gold);
+  border-radius: 5px;
+  background: var(--surface);
+}
+
+.privacy-note strong {
+  color: var(--navy);
+  font-size: 14px;
+}
+
+.privacy-note p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .consultation-intro {
+    padding: 65px 6%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .consultation-symbol {
+    min-height: 220px;
+  }
+
+  .consultation-copy h2 {
+    font-size: 30px;
+  }
+
+  .consultation-process {
+    padding: 65px 6%;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultation-enquiry {
+    padding: 65px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .consultation-enquiry h2 {
+    font-size: 29px;
+  }
+
+  .privacy-note {
+    margin: 0 6% 65px;
+  }
+}
