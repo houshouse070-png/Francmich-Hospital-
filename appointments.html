@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Francmich Hospital to request an appointment.">
+  <title>Appointment Requests | Francmich Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="home.html" class="brand">
+      <span class="brand-mark">F+</span>
+      <span>Francmich Hospital</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="doctors.html">Doctor</a>
+      <a href="consultations.html">Online Consultations</a>
+      <a href="contact.html">Contact</a>
+      <button class="theme-toggle" id="theme-toggle" type="button">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero appointment-hero">
+      <span class="eyebrow">YOUR CARE STARTS HERE</span>
+      <h1>Request an <span>Appointment</span></h1>
+      <p>
+        Contact Francmich Hospital to enquire about an appointment.
+        Our team can help you with the next steps.
+      </p>
+    </section>
+
+    <section class="appointment-section">
+      <div class="appointment-card">
+        <span class="eyebrow">APPOINTMENT ENQUIRY</span>
+        <h2>How can we contact you?</h2>
+        <p>
+          Complete the details below to prepare an appointment enquiry
+          through WhatsApp.
+        </p>
+
+        <form id="appointment-form">
+          <label for="patient-name">Your name</label>
+          <input
+            type="text"
+            id="patient-name"
+            name="patient-name"
+            placeholder="Enter your name"
+            maxlength="80"
+            required
+          >
+
+          <label for="contact-method">Preferred contact method</label>
+          <select id="contact-method" name="contact-method" required>
+            <option value="">Choose an option</option>
+            <option value="Phone call">Phone call</option>
+            <option value="WhatsApp">WhatsApp</option>
+          </select>
+
+          <label for="enquiry-type">What is your enquiry about?</label>
+          <select id="enquiry-type" name="enquiry-type" required>
+            <option value="">Choose an option</option>
+            <option value="Basic hospital services">Basic hospital services</option>
+            <option value="Obstetrics and Gynaecology">Obstetrics and Gynaecology</option>
+            <option value="Online psychological consultation">Online psychological consultation</option>
+            <option value="Other enquiry">Other enquiry</option>
+          </select>
+
+          <button type="submit" class="btn btn-primary appointment-submit">
+            Continue to WhatsApp
+          </button>
+        </form>
+
+        <p class="form-note">
+          This is an appointment request, not a confirmed booking.
+          Please do not include symptoms, diagnoses, medical records,
+          or other private health information.
+        </p>
+      </div>
+
+      <aside class="appointment-info">
+        <span class="eyebrow">CONTACT INFORMATION</span>
+        <h2>We're here to help.</h2>
+        <p>Francmich Hospital</p>
+        <p>Ekute Quarters, behind the police station,<br>
+        Ado-Ekiti, Ekiti State, Nigeria.</p>
+
+        <div class="appointment-detail">
+          <strong>Opening hours</strong>
+          <span>Monday – Sunday</span>
+          <span>8:00 AM – 11:00 PM</span>
+        </div>
+
+        <div class="appointment-detail">
+          <strong>Call the hospital</strong>
+          <a href="tel:+2348034274682">08034274682</a>
+        </div>
+
+        <div class="appointment-detail">
+          <strong>Email</strong>
+          <a href="mailto:unegbuezechukwu@gmail.com">
+            unegbuezechukwu@gmail.com
+          </a>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="brand-mark">F+</span>
+      <strong>Francmich Hospital</strong>
+      <p>We Care, God heals.</p>
+    </div>
+    <p>© <span id="year"></span> Francmich Hospital. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
