@@ -1656,3 +1656,38 @@ button:focus-visible {
     padding: 65px 20px 45px;
   }
 }
+
+/* ABOUT PAGE */
+
+.about-content-section {
+  width: min(1100px, 90%);
+  margin: 0 auto 80px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.about-content-card {
+  padding: 32px;
+  border-radius: 18px;
+  background: var(--card-bg, var(--surface));
+  border: 1px solid var(--border-color, rgba(100, 120, 140, 0.18));
+}
+
+.about-content-card h2 {
+  margin: 12px 0;
+}
+
+.about-content-card p {
+  line-height: 1.8;
+}
+
+.about-content-card h3 {
+  color: var(--accent, #168c91);
+}
+
+@media (max-width: 760px) {
+  .about-content-section {
+    grid-template-columns: 1fr;
+  }
+}
